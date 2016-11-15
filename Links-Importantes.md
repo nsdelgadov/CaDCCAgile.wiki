@@ -4,7 +4,7 @@
 
 * [Kanban](https://github.com/nsdelgadov/CaDCCAgile/projects/1)
 * [Diagrama Titanic](https://drive.google.com/file/d/0Bw39RD-AoNsOUjM3bG9la0hsTlk/view?usp=sharing)
-* [Google Drive]()
+* [Doodle](http://doodle.com/poll/anm5h4kayy7ghyy6#table)
 
 # Desarrollo
 
