@@ -1,7 +1,7 @@
 ## Equipo Algoritmos
 
 * [Felipe Ardila](https://www.facebook.com/ardilomm)
-* [Nicolas Delgado](https://www.facebook.com/hiholas)
+* [Nicolás Delgado](https://www.facebook.com/hiholas)
 * [Constanza Escobar](https://www.facebook.com/coniescof)
 
 ## Equipo Proyecto de Software
