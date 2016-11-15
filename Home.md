@@ -10,3 +10,5 @@ Es un problema que se arrastra desde hace tiempo, y si bien es una brecha que se
 
 ## True North
 
+Al [sistematizar la intuición](https://drive.google.com/file/d/0Bw39RD-AoNsOUjM3bG9la0hsTlk/view?usp=sharing) utilizando el diagrama del Titanic, y luego de varias iteraciones, se logró graficar la apreciación actual del problema. 
+
