@@ -4,3 +4,9 @@ Aquí se encontrará la información relevante al proyecto de metodologías ági
 
 ## La brecha
 
+Una de las dificultades más marcadas del centro de alumnos en nuestro departamento ha sido la de comunicar efectivamente con los alumnos del departamento. Asuntos que van desde los paseos, carretes, asados, hasta elecciones, comunicados y oportunidades. 
+
+Es un problema que se arrastra desde hace tiempo, y si bien es una brecha que se ha reducido en el tiempo, aún queda un largo camino por recorrer. 
+
+## True North
+
